@@ -134,7 +134,7 @@
   .near a { display:block; padding:10px 16px; border:1px solid #3a3a3e; border-radius:8px; background:var(--panel); color:var(--ink); text-decoration:none; font-size:14px; }
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PLDY26SL3G"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PLDY26SL3G');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PLDY26SL3G');gtag('config','AW-18608321850');</script>
 </head>
 <body>
 <header>
@@ -201,5 +201,13 @@
   </div>
 </footer>
 <div class="fixed-call"><a href="tel:+82-507-1388-9077">전화 예약 0507-1388-9077</a></div>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');
+  if(!a)return;
+  if(!/Mobi|Android|iPhone/i.test(navigator.userAgent))return;
+  if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18608321850/BASQCMvFuNEdELrqkalF'});}
+},true);
+</script>
 </body>
 </html>
