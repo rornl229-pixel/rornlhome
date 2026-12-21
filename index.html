@@ -137,7 +137,7 @@
   #view-home .hero .call { margin-top:20px; display:table; }
 #regions .near{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}#regions .near a{display:block;padding:9px 16px;border:1px solid #b8975a;border-radius:999px;color:#d4b87a;text-decoration:none;font-size:15px}#regions .near a:hover{background:#b8975a;color:#141416}</style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-PLDY26SL3G"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PLDY26SL3G');</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-PLDY26SL3G');gtag('config','AW-18608321850');</script>
 </head>
 <body>
 <header>
@@ -353,5 +353,13 @@
   route();
 </script>
 <div class="fixed-call"><a href="tel:+82-507-1388-9077">전화 예약 0507-1388-9077</a></div>
+<script>
+document.addEventListener('click',function(e){
+  var a=e.target&&e.target.closest&&e.target.closest('a[href^="tel:"]');
+  if(!a)return;
+  if(!/Mobi|Android|iPhone/i.test(navigator.userAgent))return;
+  if(typeof gtag==='function'){gtag('event','conversion',{'send_to':'AW-18608321850/BASQCMvFuNEdELrqkalF'});}
+},true);
+</script>
 </body>
 </html>
